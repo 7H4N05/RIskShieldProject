@@ -1,0 +1,2 @@
+{"ts": "2026-02-18T18:31:43Z", "action": "scan_start", "details": {"tool": "RiskShield", "version": "0.1.0"}}
+{"ts": "2026-02-18T18:31:43Z", "action": "scan_end", "details": {"status": "ok", "errors": []}}
